@@ -1,0 +1,16 @@
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/framework/Assertions.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/framework/Test.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/framework/TestRunner.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/integration/EndToEndIntegrationTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/integration/PersistenceIntegrationTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/integration/ServerSessionIntegrationTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/BufferPoolStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/ExecutorFactoryStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/ExecutorsUnitTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/LexerStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/OptimizerStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/ParserStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/PlannerStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/SemanticStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/StorageStageTest.java
+/Users/vlados/Downloads/dbms_project 2/src/test/java/ru/open/cu/student/tests/stages/WireProtocolStageTest.java

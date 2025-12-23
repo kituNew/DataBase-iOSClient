@@ -1,0 +1,7 @@
+ru/open/cu/student/sql/parser/SqlParser$1.class
+ru/open/cu/student/index/IndexStore$1.class
+ru/open/cu/student/sql/semantic/SemanticAnalyzer$1.class
+ru/open/cu/student/index/BTreeIndex$1.class
+ru/open/cu/student/storage/RowSerializer$1.class
+ru/open/cu/student/sql/exec/PredicateEvaluator$1.class
+ru/open/cu/student/memory/serializer/HeapTupleSerializer$1.class

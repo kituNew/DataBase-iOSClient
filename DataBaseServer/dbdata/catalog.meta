@@ -1,0 +1,3 @@
+TABLE|users|0
+COLUMN|users|id|INT64|true
+COLUMN|users|name|VARCHAR|true
